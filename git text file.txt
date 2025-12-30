@@ -1,0 +1,52 @@
+$ git config --system user.name "Akash"
+$ git config --system user.email "Akashknayak22@gmail.com"
+$ git config --global user.name "Akash"
+$ git config --global user.email "Akashknayak22@gmail.com"
+$ mkdir gitexp
+$ cd gitexp
+$ git init
+$ nano p1.txt
+$ git add p1.txt
+$ git commit -m "file 1"
+$ git log
+prm 2
+$ git checkout -b feature-branch
+$ nano 2.txt
+$ git add 2.txt
+$ git commit -m "2 file"
+$ git checkout master
+$ git merge feature-branch
+$ git log
+prm 3
+$ nano 3.txt
+$ git add 3.txt
+$ git stash save "file 3 stashed"
+$ git checkout feature-branch
+$ git stash apply
+$ git commit -m "file 3"
+$ git log
+prm4
+$ git clone https://github.com/Akashk-2025/Gitlab.git
+prm5
+$ git remote set-url origin https://github.com/Akashk-2025/Gitlab.git
+$ pwd
+$ cd ..
+$ git remote add origin https://github.com/Akashk-2025/Gitlab.git
+$ git remote set-url origin https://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@github.com/Akashk-2025/Gitlab.git
+$ git branch
+$ git checkout main
+$ git fetch origin
+$ git rebase origin/main
+$ git push origin main
+prm 6
+$ git merge main -m "hi this is master"
+$ git merge master -m "hi this is master"
+prm7
+$ nano 4.txt
+$ git add 4.txt
+$ git commit -m "file 4"
+$ git log --oneline
+$ ^c
+$ git tag v1.0
+$ git tag
+$ git push origin --tag
